@@ -1,0 +1,128 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  background: #f4f4f4;
+  color: #333;
+}
+
+header {
+  background: #222;
+  color: #fff;
+  padding: 1rem;
+  text-align: center;
+}
+
+header nav a {
+  color: #fff;
+  margin: 0 10px;
+  text-decoration: none;
+}
+
+.hero {
+  background: #ffe4e1;
+  text-align: center;
+  padding: 2rem;
+}
+
+.product-section {
+  padding: 2rem;
+}
+
+.product-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+.product {
+  background: #fff;
+  padding: 1rem;
+  border-radius: 8px;
+  width: 200px;
+  box-shadow: 0 0 5px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.product img {
+  width: 100%;
+  height: auto;
+  margin-bottom: 0.5rem;
+}
+
+button {
+  background: #000;
+  color: #fff;
+  padding: 0.5rem;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+button:hover {
+  background: #444;
+}
+
+.contact {
+  padding: 2rem;
+  background: #fff;
+  text-align: center;
+}
+
+footer {
+  background: #222;
+  color: #fff;
+  text-align: center;
+  padding: 1rem;
+}
+.cart-popup {
+  position: fixed;
+  top: 30%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: white;
+  border: 2px solid #000;
+  padding: 20px;
+  z-index: 9999;
+  display: none;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+body {
+  font-family: 'Poppins', sans-serif;
+}
+.filter-buttons {
+  text-align: center;
+  margin-bottom: 1rem;
+}
+.filter-buttons button {
+  margin: 0 10px;
+  padding: 0.5rem 1rem;
+}
+.cart-popup {
+  position: fixed;
+  top: 35%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: #fff;
+  border: 2px solid #000;
+  padding: 20px;
+  z-index: 9999;
+  display: none;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+  border-radius: 8px;
+  text-align: center;
+}
+.cart-popup button {
+  margin-top: 10px;
+  padding: 5px 10px;
+  background: #000;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+}

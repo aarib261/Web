@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>UrbanStyle - Clothing Store</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>UrbanStyle</h1>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#men">Men</a>
+      <a href="#women">Women</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2>Style that speaks</h2>
+    <p>Trendy wear for men & women</p>
+  </section>
+
+  <section id="men" class="product-section">
+    <h2>Men's Collection</h2>
+    <div class="product-grid">
+      <div class="product">
+        <img src="https://via.placeholder.com/200x250?text=Men+T-Shirt" alt="Men T-Shirt">
+        <h3>Casual T-Shirt</h3>
+        <p>₹499</p>
+        <button onclick="buyNow('Casual T-Shirt')">Buy Now</button>
+      </div>
+      <div class="product">
+        <img src="https://via.placeholder.com/200x250?text=Men+Jeans" alt="Men Jeans">
+        <h3>Denim Jeans</h3>
+        <p>₹999</p>
+        <button onclick="buyNow('Denim Jeans')">Buy Now</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="women" class="product-section">
+    <h2>Women's Collection</h2>
+    <div class="product-grid">
+      <div class="product">
+        <img src="https://via.placeholder.com/200x250?text=Women+Top" alt="Women Top">
+        <h3>Trendy Top</h3>
+        <p>₹599</p>
+        <button onclick="buyNow('Trendy Top')">Buy Now</button>
+      </div>
+      <div class="product">
+        <img src="https://via.placeholder.com/200x250?text=Women+Dress" alt="Women Dress">
+        <h3>Floral Dress</h3>
+        <p>₹1,299</p>
+        <button onclick="buyNow('Floral Dress')">Buy Now</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>Contact Us</h2>
+    <p>Email: support@aarib363@gmail.com</p>
+    <p>Instagram: @arbx.co</p>
+  </section>
+
+  <footer>
+    <p>© 2025 UrbanStyle. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+<div class="product">
+  <img src="https://via.placeholder.com/200x250?text=Hoodie" alt="Hoodie">
+  <h3>Winter Hoodie</h3>
+  <p>₹1,199</p>
+  <button onclick="buyNow('Winter Hoodie')">Buy Now</button>
+</div>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+<a href="https://wa.me/919075891422?text=I'm%20interested%20in%20your%20products" target="_blank">
+  <button style="background: #25D366;">Message on WhatsApp</button>
+</a>
+
+<div class="filter-buttons">
+  <button onclick="filterProducts('all')">All</button>
+  <button onclick="filterProducts('men')">Men</button>
+  <button onclick="filterProducts('women')">Women</button>
+  <div id="cart-popup" class="cart-popup" style="display: none;">
+  <p id="cart-msg">Product added to cart!</p>
+  <button onclick="closeCart()">Close</button>
+</div>
+
+</div>
